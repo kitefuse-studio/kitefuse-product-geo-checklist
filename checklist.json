@@ -1,0 +1,69 @@
+{
+  "studio": "KiteFuse",
+  "website": "https://kitefuse.com/",
+  "tool_url": "https://kitefuse.com/audit-tool",
+  "tool_behavior_note": "Inspects pasted product page copy or HTML directly; does not crawl live URLs.",
+  "version": "1.0.0",
+  "rules": [
+    {
+      "id": "entity-identity",
+      "priority": "P0",
+      "title": "Explicit Brand & Model Name",
+      "requirement": "H1 and opening paragraph name brand, model, and category explicitly."
+    },
+    {
+      "id": "answer-first-summary",
+      "priority": "P0",
+      "title": "Direct Buyer Summary",
+      "requirement": "Opening 2-3 sentences state target buyer, core material, and primary use case."
+    },
+    {
+      "id": "html-spec-table",
+      "priority": "P0",
+      "title": "Machine-Readable Spec Table",
+      "requirement": "Dimensions, weight, and materials exist in plain HTML table/list, not image-only banners."
+    },
+    {
+      "id": "unit-consistency",
+      "priority": "P0",
+      "title": "Consistent Measurement Units",
+      "requirement": "No conflicting values between body text, spec table, and JSON-LD."
+    },
+    {
+      "id": "schema-visible-parity",
+      "priority": "P0",
+      "title": "JSON-LD Matches Visible Page",
+      "requirement": "Product schema fields match rendered copy 1:1."
+    },
+    {
+      "id": "buyer-faq-coverage",
+      "priority": "P1",
+      "title": "Real Buyer Question Answers",
+      "requirement": "Answers compatibility, sizing, care, warranty, and box contents directly."
+    },
+    {
+      "id": "variant-clarity",
+      "priority": "P1",
+      "title": "Clear Variant & SKU Distinction",
+      "requirement": "Each edition/size carries an explicit model/SKU code and clear spec delta."
+    },
+    {
+      "id": "proof-and-boundaries",
+      "priority": "P1",
+      "title": "Verifiable Proof & Honest Limits",
+      "requirement": "Claims are concrete and bounded; no unverified superlatives."
+    },
+    {
+      "id": "canonical-and-headings",
+      "priority": "P1",
+      "title": "Clean Heading & Canonical Hierarchy",
+      "requirement": "Single H1, descriptive title, clean canonical."
+    },
+    {
+      "id": "visual-text-alignment",
+      "priority": "P2",
+      "title": "Visual & Text Alignment",
+      "requirement": "Alt text and captions describe the actual SKU and material shown."
+    }
+  ]
+}
