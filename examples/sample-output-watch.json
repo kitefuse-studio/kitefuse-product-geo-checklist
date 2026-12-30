@@ -1,0 +1,28 @@
+{
+  "source": "KiteFuse Product GEO Checklist v1.0 (https://kitefuse.com/audit-tool)",
+  "input_type": "pasted_html",
+  "passed": 2,
+  "failed": 8,
+  "critical_findings": [
+    {
+      "rule": "schema-visible-parity",
+      "severity": "high",
+      "detail": "JSON-LD lists price $590 USD and 40mm case name, while visible copy shows $640 USD and 38mm diameter."
+    },
+    {
+      "rule": "html-spec-table",
+      "severity": "high",
+      "detail": "Dimensions, water resistance, movement, and strap width are hidden inside /specs-banner.png instead of HTML text."
+    },
+    {
+      "rule": "proof-and-boundaries",
+      "severity": "medium",
+      "detail": "Unverifiable superlative ('The best everyday watch', 'Engineered to perfection') with no factual proof."
+    },
+    {
+      "rule": "canonical-and-headings",
+      "severity": "medium",
+      "detail": "Generic <title> ('Shop Watch') omits brand, model, and SKU."
+    }
+  ]
+}

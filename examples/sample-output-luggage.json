@@ -1,0 +1,28 @@
+{
+  "source": "KiteFuse Product GEO Checklist v1.0 (https://kitefuse.com/audit-tool)",
+  "input_type": "pasted_copy",
+  "passed": 2,
+  "failed": 8,
+  "critical_findings": [
+    {
+      "rule": "unit-consistency",
+      "severity": "high",
+      "detail": "2.8 kg equals ~6.17 lbs, contradicting the stated 7.1 lbs."
+    },
+    {
+      "rule": "html-spec-table",
+      "severity": "high",
+      "detail": "Exact exterior dimensions (H x W x D in cm/in) and capacity (L) are missing, so AI cannot verify airline carry-on compliance."
+    },
+    {
+      "rule": "proof-and-boundaries",
+      "severity": "medium",
+      "detail": "'Lifetime guarantee on everything' lacks clear warranty exclusions (airline damage vs manufacturing defects)."
+    },
+    {
+      "rule": "buyer-faq-coverage",
+      "severity": "medium",
+      "detail": "No details on wheel replacement, TSA lock type, or shell polycarbonate grade."
+    }
+  ]
+}
